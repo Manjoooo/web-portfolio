@@ -88,11 +88,27 @@
 
 
 	<style>
-		.navbar-brand span {
-			background: #78A98D !important;
-			color: #2F7D5B !important;
-		}
-	</style>
+    .navbar-brand::before,
+    .navbar-brand::after {
+        content: none !important;
+       }
+
+    .ftco-navbar-light .navbar-brand span {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        background: #2F7D5B !important;
+        color: #FFFFFF !important;
+        font-weight: 900;
+        line-height: 1;
+        margin-right: 3px;
+        vertical-align: middle;
+        position: static !important;
+       }
+    </style>
 
 
 	<style>
